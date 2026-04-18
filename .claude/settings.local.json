@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew cleanTest test --tests \"ru.voit.tests.PageInspectTest.step1_inspectMainPage\" --info)"
+    ]
+  }
+}
